@@ -21,6 +21,8 @@ def get_discount(user):
 
     return 0
 
+def additional_function():
+    print("This is an additional function that can be used for future enhancements.")
 
 def main():
     user = create_user(
@@ -33,6 +35,8 @@ def main():
         print(user.get_info())
         print("Discount:", get_discount(user))
 
+def another_function():
+    print("This is another function that can be used for future enhancements.")
 
 if __name__ == "__main__":
     main()
